@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/nsclc_evidence_map.html" }
+  ]
+}
